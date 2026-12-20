@@ -8,5 +8,4 @@ TestTextCanvas is one of [Richèl Bilderbeek's testing tools](https://richelbild
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestTextCanvas)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
