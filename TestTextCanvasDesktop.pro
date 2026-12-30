@@ -7,12 +7,13 @@ include(../RibiLibraries/GeneralDesktop.pri)
 #Console
 include(../RibiClasses/CppCanvas/CppCanvas.pri)
 include(../RibiClasses/CppContainer/CppContainer.pri)
-include(../RibiClasses/CppDotMatrix/CppDotMatrix.pri)
+include(../DotMatrix/DotMatrix.pri)
 include(../RibiClasses/CppFuzzy_equal_to/CppFuzzy_equal_to.pri)
 include(../RibiClasses/CppImageCanvas/CppImageCanvas.pri)
+include(../RibiClasses/CppTestTimer/CppTestTimer.pri)
 include(../RibiClasses/CppTextCanvas/CppTextCanvas.pri)
 #Desktop
-include(../RibiClasses/CppQtDotMatrix/CppQtDotMatrix.pri)
+include(../DotMatrix/QtDotMatrix.pri)
 include(../RibiClasses/CppQtCanvas/CppQtCanvas.pri)
 include(../TestTextCanvas/TestTextCanvasDesktop.pri)
 
